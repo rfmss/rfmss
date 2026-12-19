@@ -4,10 +4,11 @@
 
 ### Escritor que programa. Desenvolvedor que escuta as palavras.
 
-Construo ferramentas de linguagem e organização **gratuitas, privadas e feitas para durar**.
+Construo ferramentas de linguagem, organização e jogos autorais **gratuitos, privados e feitos para durar**.
 
 [![Portfólio](https://img.shields.io/badge/ABRIR_O_PORTFÓLIO-RAFA.PRO.BR-FF5A19?style=for-the-badge&labelColor=161817)](https://rafa.pro.br)
-[![Escrevaral](https://img.shields.io/badge/CONHECER_O_ESCREVARAL-OFICINA_DE_ESCRITA-D8F0F8?style=for-the-badge&labelColor=161817)](https://escrevaral.com)
+[![Escrevaral](https://img.shields.io/badge/ESCREVARAL-OFICINA_DE_ESCRITA-D8F0F8?style=for-the-badge&labelColor=161817)](https://escrevaral.com)
+[![Bora Pra Rua](https://img.shields.io/badge/BORA_PRA_RUA-ARCADE_2D-FD0002?style=for-the-badge&labelColor=161817)](https://boraprarua.games)
 [![E-mail](https://img.shields.io/badge/CONTATO-RAFAMASS%40PROTON.ME-F3EEE4?style=for-the-badge&labelColor=161817)](mailto:rafamass@proton.me)
 
 </div>
@@ -22,7 +23,7 @@ Construo ferramentas de linguagem e organização **gratuitas, privadas e feitas
 
 ### [Escrevaral](https://escrevaral.com)
 
-Oficina local para escritores brasileiros: editor, leitura linguística, organização de projetos e prova de autoria sem transformar o texto em matéria-prima para uma nuvem.
+Oficina local para escritores brasileiros: editor, leitura linguística regra a regra, organização de projetos e prova de autoria sem transformar o texto em matéria-prima para uma nuvem.
 
 `gratuito` · `offline-first` · `sem cadastro` · `sem IA` · `seus textos são seus`
 
@@ -39,14 +40,23 @@ Sistema visual público baseado em **oficina, arquivo, blueprint e impressão**:
 </tr>
 </table>
 
-## Produtos em campo
+## Linguagem, casa & cidadania
 
 | Registro | Função | Abrir |
 | :--- | :--- | :---: |
-| **Dirlizanu** | Quebra-cabeça deslizante com campanha, desafios auditados e interação direta. | [produto ↗](https://rfmss.github.io/dirlizanu/) · [código ↗](https://github.com/rfmss/dirlizanu) |
-| **Pomodoro** | Timer livre e ciclo Pomodoro local, responsivo e com retomada de sessão. | [produto ↗](https://rfmss.github.io/pomodoro/) · [código ↗](https://github.com/rfmss/pomodoro) |
-| **Boletos Mil** | Organização doméstica local-first para acompanhar compromissos sem entregar os dados. | [produto ↗](https://rfmss.github.io/boletosmil/) |
-| **Rafa.pro.br** | Portfólio editorial e catálogo vivo dos produtos Rafa Mass. | [visitar ↗](https://rafa.pro.br) · [código ↗](https://github.com/rfmss/rfmss.github.io) |
+| **Escrevaral** | Oficina literária offline em PT-BR com motor gramatical verificável e prova de autoria. | [produto ↗](https://escrevaral.com) · [código ↗](https://github.com/rfmss/escrevaral) |
+| **Boletos Mil** | Organização doméstica local-first para contas, parcelas e comprovantes sem nuvem nem cadastro. | [produto ↗](https://rafa.pro.br/boletosmil/) · [código ↗](https://github.com/rfmss/boletosmil) |
+| **Pomodoro** | Timer livre e ciclo Pomodoro local, responsivo e com retomada automática de sessão. | [produto ↗](https://rafa.pro.br/pomodoro/) · [código ↗](https://github.com/rfmss/pomodoro) |
+| **Dona Yô Brasil** | Painel cívico em linguagem simples que traduz Congresso, Executivo e Judiciário com prazos e fonte oficial. | [produto ↗](https://rafa.pro.br/donayobrasil/) · [código ↗](https://github.com/rfmss/donayobrasil) |
+| **Rafa.pro.br** | Portfólio editorial e catálogo vivo dos projetos Rafa Mass. | [visitar ↗](https://rafa.pro.br) · [código ↗](https://github.com/rfmss/rfmss.github.io) |
+
+## Jogos & experimentos interativos
+
+| Registro | Função | Abrir |
+| :--- | :--- | :---: |
+| **Bora Pra Rua** | Fliperama arcade 2D brasileiro — 8 lutadores, 7 cenários, Modo Torre e PWA 100% offline em 60 Hz. | [jogar ↗](https://boraprarua.games) · [código ↗](https://github.com/rfmss/boraprarua) |
+| **Bijuled** | Match-3 com Fluent Emojis, 50 fases, criaturas especiais e cascatas em PWA leve. | [jogar ↗](https://rafa.pro.br/bijuled/) · [código ↗](https://github.com/rfmss/bijuled) |
+| **Dirlizanu** | Quebra-cabeça deslizante com campanha, desafios auditados e interação direta. | [jogar ↗](https://rafa.pro.br/dirlizanu/) · [código ↗](https://github.com/rfmss/dirlizanu) |
 
 ## Princípios de construção
 
@@ -92,7 +102,7 @@ Minha stack favorita desaparece entre a pessoa e aquilo que ela quer criar: web 
 
 **Estrutura antes do ornamento. Código é linguagem.**
 
-Brasil · [rafa.pro.br](https://rafa.pro.br) · [escrevaral.com](https://escrevaral.com) · [rafamass@proton.me](mailto:rafamass@proton.me)
+Brasil · [rafa.pro.br](https://rafa.pro.br) · [escrevaral.com](https://escrevaral.com) · [boraprarua.games](https://boraprarua.games) · [rafamass@proton.me](mailto:rafamass@proton.me)
 
 <sub>`rfmss` é a matrícula técnica. Rafa Mass é a assinatura pública.</sub>
 
