@@ -3,14 +3,14 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="Rafa Mass — Creative Technologist | LLM-Native Builder" src="./assets/hero-light.svg" width="100%">
+  <img alt="Rafa Mass — Creative Technologist | Maker" src="./assets/hero-light.svg" width="100%">
 </picture>
 
 <a id="pt-br"></a>
 
-**Creative Technologist | LLM-Native Builder**
+**Creative Technologist | Maker**
 
-Sou **Rafa Mass** (Rafael Massena): escritor, professor de língua portuguesa e ex-diretor de arte por 10 anos na publicidade. Hoje dirijo IA em linguagem natural para tirar do papel minhas próprias ferramentas e jogos — gratuitos, leves e direto no navegador.
+Sou **Rafa Mass**: escritor, professor de língua portuguesa e ex-diretor de arte por 10 anos na publicidade. Hoje dirijo IA em linguagem natural para tirar do papel minhas próprias ferramentas e jogos — gratuitos, leves e direto no navegador.
 
 **[rafa.pro.br ↗](https://rafa.pro.br)** · [Mastodon (`@rfmss@hachyderm.io`)](https://hachyderm.io/@rfmss) · [Bluesky](https://bsky.app/profile/rafamass.bsky.social) · [Instagram](https://www.instagram.com/irafamass/) · [rafamass@proton.me](mailto:rafamass@proton.me)
 
@@ -44,9 +44,9 @@ Jogo de luta 2D independente e satírico, com 8 lutadores, 7 cenários e Modo To
 
 ## English
 
-**Creative Technologist | LLM-Native Builder**
+**Creative Technologist | Maker**
 
-I'm **Rafa Mass** (Rafael Massena) — Brazilian writer, Portuguese teacher, and former art director with 10 years leading creative and technical teams in advertising. Today I direct AI in natural language to build free, lightweight, browser-based tools and games.
+I'm **Rafa Mass** — Brazilian writer, Portuguese teacher, and former art director with 10 years leading creative and technical teams in advertising. Today I direct AI in natural language to build free, lightweight, browser-based tools and games.
 
 **[rafa.pro.br ↗](https://rafa.pro.br)** · [Mastodon](https://hachyderm.io/@rfmss) · [Bluesky](https://bsky.app/profile/rafamass.bsky.social) · [rafamass@proton.me](mailto:rafamass@proton.me)
 
