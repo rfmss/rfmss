@@ -1,109 +1,59 @@
-<div align="center">
+<p align="right"><a href="#pt-br">Português</a> · <a href="#english">English</a></p>
 
-<img src="./assets/hero.svg" width="100%" alt="Rafa Mass — escrita, língua portuguesa, educação e software" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Rafa Mass — Creative Technologist | LLM-Native Builder" src="./assets/hero-light.svg" width="100%">
+</picture>
 
-### Escritor que programa. Desenvolvedor que escuta as palavras.
+<a id="pt-br"></a>
 
-Construo ferramentas de linguagem, organização e jogos autorais **gratuitos, privados e feitos para durar**.
+**Creative Technologist | LLM-Native Builder**
 
-[![Portfólio](https://img.shields.io/badge/ABRIR_O_PORTFÓLIO-RAFA.PRO.BR-FF5A19?style=for-the-badge&labelColor=161817)](https://rafa.pro.br)
-[![Escrevaral](https://img.shields.io/badge/ESCREVARAL-OFICINA_DE_ESCRITA-D8F0F8?style=for-the-badge&labelColor=161817)](https://escrevaral.com)
-[![Bora Pra Rua](https://img.shields.io/badge/BORA_PRA_RUA-ARCADE_2D-FD0002?style=for-the-badge&labelColor=161817)](https://boraprarua.games)
-[![E-mail](https://img.shields.io/badge/CONTATO-RAFAMASS%40PROTON.ME-F3EEE4?style=for-the-badge&labelColor=161817)](mailto:rafamass@proton.me)
+Sou **Rafa Mass** (Rafael Massena): escritor, professor de língua portuguesa e ex-diretor de arte por 10 anos na publicidade. Hoje dirijo IA em linguagem natural para tirar do papel minhas próprias ferramentas e jogos — gratuitos, leves e direto no navegador.
 
-</div>
-
-<br />
-
-## Oficina em andamento
-
-<table>
-<tr>
-<td width="58%" valign="top">
-
-### [Escrevaral](https://escrevaral.com)
-
-Oficina local para escritores brasileiros: editor, leitura linguística regra a regra, organização de projetos e prova de autoria sem transformar o texto em matéria-prima para uma nuvem.
-
-`gratuito` · `offline-first` · `sem cadastro` · `sem IA` · `seus textos são seus`
-
-</td>
-<td width="42%" valign="top">
-
-### RafaMass Blueprint
-
-Sistema visual público baseado em **oficina, arquivo, blueprint e impressão**: papel gesso, tinta preta, linhas cyan, metadados técnicos, sombras rígidas e uma única ruptura vermelhão.
-
-[folha de estilo](https://github.com/rfmss/rfmss.github.io/blob/main/assets/css/rafamass-blueprint.css) · [assinatura visual](https://github.com/rfmss/rfmss.github.io/blob/main/docs/ASSINATURA-VISUAL.md) · [guia de implementação](https://github.com/rfmss/dirlizanu/blob/main/docs/IMPLEMENTAR-VISUAL.md)
-
-</td>
-</tr>
-</table>
-
-## Linguagem, casa & cidadania
-
-| Registro | Função | Abrir |
-| :--- | :--- | :---: |
-| **Escrevaral** | Oficina literária offline em PT-BR com motor gramatical verificável e prova de autoria. | [produto ↗](https://escrevaral.com) · [código ↗](https://github.com/rfmss/escrevaral) |
-| **Boletos Mil** | Organização doméstica local-first para contas, parcelas e comprovantes sem nuvem nem cadastro. | [produto ↗](https://rafa.pro.br/boletosmil/) · [código ↗](https://github.com/rfmss/boletosmil) |
-| **Pomodoro** | Timer livre e ciclo Pomodoro local, responsivo e com retomada automática de sessão. | [produto ↗](https://rafa.pro.br/pomodoro/) · [código ↗](https://github.com/rfmss/pomodoro) |
-| **Dona Yô Brasil** | Painel cívico em linguagem simples que traduz Congresso, Executivo e Judiciário com prazos e fonte oficial. | [produto ↗](https://rafa.pro.br/donayobrasil/) · [código ↗](https://github.com/rfmss/donayobrasil) |
-| **Rafa.pro.br** | Portfólio editorial e catálogo vivo dos projetos Rafa Mass. | [visitar ↗](https://rafa.pro.br) · [código ↗](https://github.com/rfmss/rfmss.github.io) |
-
-## Jogos & experimentos interativos
-
-| Registro | Função | Abrir |
-| :--- | :--- | :---: |
-| **Bora Pra Rua** | Fliperama arcade 2D brasileiro — 8 lutadores, 7 cenários, Modo Torre e PWA 100% offline em 60 Hz. | [jogar ↗](https://boraprarua.games) · [código ↗](https://github.com/rfmss/boraprarua) |
-| **Bijuled** | Match-3 com Fluent Emojis, 50 fases, criaturas especiais e cascatas em PWA leve. | [jogar ↗](https://rafa.pro.br/bijuled/) · [código ↗](https://github.com/rfmss/bijuled) |
-| **Dirlizanu** | Quebra-cabeça deslizante com campanha, desafios auditados e interação direta. | [jogar ↗](https://rafa.pro.br/dirlizanu/) · [código ↗](https://github.com/rfmss/dirlizanu) |
-
-## Princípios de construção
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**01 // Privacidade é o padrão**  
-O dado permanece local sempre que a função permite.
-
-**02 // A ferramenta não é a autora**  
-Software apoia a escrita sem disputar sua voz.
-
-</td>
-<td width="50%" valign="top">
-
-**03 // Função antes do efeito**  
-A interface deve funcionar antes de tentar encantar.
-
-**04 // Acesso não deveria ser luxo**  
-Projetos essenciais devem continuar leves e abertos.
-
-</td>
-</tr>
-</table>
-
-## Materiais escolhidos
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-161817?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-161817?style=flat-square&logo=html5&logoColor=FF5A19" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-161817?style=flat-square&logo=css3&logoColor=36A7D2" alt="CSS3" />
-  <img src="https://img.shields.io/badge/PWA-161817?style=flat-square&logo=pwa&logoColor=D8F0F8" alt="Progressive Web Apps" />
-  <img src="https://img.shields.io/badge/local--first-161817?style=flat-square&logoColor=F3EEE4" alt="local-first" />
-  <img src="https://img.shields.io/badge/vanilla_web-161817?style=flat-square&logoColor=F3EEE4" alt="Web sem framework" />
-</p>
-
-Minha stack favorita desaparece entre a pessoa e aquilo que ela quer criar: web aberta, JavaScript direto, interfaces acessíveis e software local-first.
+**[rafa.pro.br ↗](https://rafa.pro.br)** · [Mastodon (`@rfmss@hachyderm.io`)](https://hachyderm.io/@rfmss) · [Bluesky](https://bsky.app/profile/rafamass.bsky.social) · [Instagram](https://www.instagram.com/irafamass/) · [rafamass@proton.me](mailto:rafamass@proton.me)
 
 ---
 
-<div align="center">
+## Projetos principais
 
-**Estrutura antes do ornamento. Código é linguagem.**
+### [Escrevaral](https://escrevaral.com/?ref=github) — Oficina literária offline em português brasileiro
+Editor gratuito para escritores e turmas de oficina de escrita. Funciona sem cadastro, sem nuvem e offline após o primeiro acesso, com dicionário local, lentes sob escolha explícita e registro local verificável (`SHA-256`).
 
-Brasil · [rafa.pro.br](https://rafa.pro.br) · [escrevaral.com](https://escrevaral.com) · [boraprarua.games](https://boraprarua.games) · [rafamass@proton.me](mailto:rafamass@proton.me)
+*Transparência:* uso IA para construir e testar o software; **dentro do Escrevaral, nenhuma IA toca no texto de quem escreve.**
 
-<sub>`rfmss` é a matrícula técnica. Rafa Mass é a assinatura pública.</sub>
+**[Abrir o Escrevaral ↗](https://escrevaral.com/?ref=github)** · **[Guia curto para oficineiros ↗](https://escrevaral.com/oficineiros/)** · [Repositório](https://github.com/rfmss/escrevaral)
 
-</div>
+---
+
+### [Bora pra Rua](https://boraprarua.games/?ref=github) — Fliperama arcade 2D brasileiro no navegador
+Jogo de luta 2D independente e satírico, com 8 lutadores, 7 cenários e Modo Torre. Abre direto no navegador (celular ou PC), gratuito e sem instalar nada — com opção de PWA offline e APK Android verificável.
+
+**[▶ Jogar no navegador ↗](https://boraprarua.games/?ref=github)** · [Repositório](https://github.com/rfmss/boraprarua)
+
+---
+
+### Também aberto aqui · e o que existe fora desta vitrine
+- **[Dirlizanu](https://rafa.pro.br/dirlizanu/?ref=github)** ([repositório](https://github.com/rfmss/dirlizanu)) — Quebra-cabeça deslizante offline (`4×4` e `5×5`) com campanha de 10 capítulos e 50 desafios auditados.
+- **Outros projetos e obras:** mantenho esta vitrine enxuta nos projetos principais, mas também construo utilitários locais (*Boletos Mil*, *Pomodoro*, *Bijuled*), experimentos e publiquei o livro *Um ano sabático no fim do mundo* (2020) — tudo reunido em **[rafa.pro.br](https://rafa.pro.br)**.
+
+---
+
+<a id="english"></a>
+
+## English
+
+**Creative Technologist | LLM-Native Builder**
+
+I'm **Rafa Mass** (Rafael Massena) — Brazilian writer, Portuguese teacher, and former art director with 10 years leading creative and technical teams in advertising. Today I direct AI in natural language to build free, lightweight, browser-based tools and games.
+
+**[rafa.pro.br ↗](https://rafa.pro.br)** · [Mastodon](https://hachyderm.io/@rfmss) · [Bluesky](https://bsky.app/profile/rafamass.bsky.social) · [rafamass@proton.me](mailto:rafamass@proton.me)
+
+*Language note: both flagship projects below are in **Brazilian Portuguese** (a PT-BR literary writing studio and a satirical Brazilian 2D fighter), shared here as local-first craft and AI-directed product building.*
+
+- **[Escrevaral ↗](https://escrevaral.com/?ref=github)** ([repo](https://github.com/rfmss/escrevaral) · [workshop guide](https://escrevaral.com/oficineiros/)) — Offline-first Brazilian Portuguese writing studio. Built with AI assistance; **zero AI runs inside the editor**.
+- **[Bora pra Rua ↗](https://boraprarua.games/?ref=github)** ([repo](https://github.com/rfmss/boraprarua)) — Free 2D satirical Brazilian arcade fighter playable directly in the browser, no install required.
+- **[Dirlizanu ↗](https://rafa.pro.br/dirlizanu/?ref=github)** ([repo](https://github.com/rfmss/dirlizanu)) — Offline sliding-puzzle game (10 chapters + 50 audited challenges).
+
+Other local utilities, experiments, and my book live in private repos or at **[rafa.pro.br](https://rafa.pro.br)**.
